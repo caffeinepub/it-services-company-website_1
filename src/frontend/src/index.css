@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        
+        /* Tech/Futuristic Theme - Light Mode */
+        /* Electric Blue, Purple, Dark Gray palette */
+        --background: 0.99 0 0;
+        --foreground: 0.15 0.01 250;
+        
+        --card: 1 0 0;
+        --card-foreground: 0.15 0.01 250;
+        
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0.01 250;
+        
+        /* Electric Blue Primary */
+        --primary: 0.6 0.25 250;
+        --primary-foreground: 0.99 0 0;
+        
+        /* Purple Secondary */
+        --secondary: 0.65 0.22 290;
+        --secondary-foreground: 0.99 0 0;
+        
+        /* Vibrant Accent */
+        --accent: 0.7 0.2 270;
+        --accent-foreground: 0.99 0 0;
+        
+        --muted: 0.96 0.005 250;
+        --muted-foreground: 0.45 0.01 250;
+        
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.99 0 0;
+        
+        --border: 0.92 0.01 250;
+        --input: 0.92 0.01 250;
+        --ring: 0.6 0.25 250;
+        
+        --chart-1: 0.6 0.25 250;
+        --chart-2: 0.65 0.22 290;
+        --chart-3: 0.7 0.2 270;
+        --chart-4: 0.55 0.23 230;
+        --chart-5: 0.62 0.24 260;
+    }
+
+    .dark {
+        /* Tech/Futuristic Theme - Dark Mode */
+        /* Enhanced contrast with bright accents */
+        --background: 0.12 0.015 250;
+        --foreground: 0.95 0.01 250;
+        
+        --card: 0.18 0.02 250;
+        --card-foreground: 0.95 0.01 250;
+        
+        --popover: 0.15 0.018 250;
+        --popover-foreground: 0.95 0.01 250;
+        
+        /* Bright Electric Blue */
+        --primary: 0.7 0.28 250;
+        --primary-foreground: 0.12 0.015 250;
+        
+        /* Vibrant Purple */
+        --secondary: 0.72 0.25 290;
+        --secondary-foreground: 0.12 0.015 250;
+        
+        /* Bright Accent */
+        --accent: 0.75 0.23 270;
+        --accent-foreground: 0.12 0.015 250;
+        
+        --muted: 0.25 0.02 250;
+        --muted-foreground: 0.6 0.015 250;
+        
+        --destructive: 0.65 0.25 27.325;
+        --destructive-foreground: 0.12 0.015 250;
+        
+        --border: 0.28 0.025 250;
+        --input: 0.28 0.025 250;
+        --ring: 0.7 0.28 250;
+        
+        --chart-1: 0.7 0.28 250;
+        --chart-2: 0.72 0.25 290;
+        --chart-3: 0.75 0.23 270;
+        --chart-4: 0.68 0.26 230;
+        --chart-5: 0.71 0.27 260;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-bold;
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+    
+    /* Grid pattern for backgrounds */
+    .bg-grid-pattern {
+        background-image: 
+            linear-gradient(to right, oklch(var(--border)) 1px, transparent 1px),
+            linear-gradient(to bottom, oklch(var(--border)) 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+    
+    /* Floating animation */
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+    
+    .animate-float {
+        animation: float 6s ease-in-out infinite;
+    }
+    
+    .delay-500 {
+        animation-delay: 0.5s;
+    }
+    
+    .delay-1000 {
+        animation-delay: 1s;
+    }
+}
+

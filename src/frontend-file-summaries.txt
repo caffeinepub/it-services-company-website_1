@@ -1,0 +1,19 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup for IT services company, including routes for home and eight service pages (web dev, app dev, SEO, AI/ML, cloud, backend, business management, and other expertise).",
+  "frontend/src/components/Layout.tsx": "Shared layout component with modern header featuring gradient logo, responsive navigation for all service pages, mobile menu, and footer with company branding, social media links, and contact information.",
+  "frontend/src/pages/HomePage.tsx": "IT services company home page with eye-catching hero section featuring animated gradients, comprehensive services grid with 8 offerings, client trust indicators, testimonials, stats section, and strong call-to-action.",
+  "frontend/src/pages/RadiologyPage.tsx": "Radiology department page with banner, detailed description, comprehensive list of imaging services, specialist profiles, and department contact information.",
+  "frontend/src/pages/KidneySpecialistPage.tsx": "Nephrology department page with banner, detailed description of kidney care services, list of treatments offered, specialist profiles, and department contact information.",
+  "frontend/src/pages/SurgeryPage.tsx": "Surgery department page with banner, detailed description of surgical services, comprehensive list of procedures, specialist profiles, and department contact information.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as backend has no functionality; all content is static and managed in frontend components.",
+  "frontend/src/index.css": "Global styles with futuristic OKLCH color system using electric blue, purple, and dark gray palette for both light and dark modes, plus custom utilities for grid patterns and floating animations.",
+  "frontend/src/pages/WebDevelopmentPage.tsx": "Web development service page with hero banner, feature highlights, technology stack display, comprehensive service list, and call-to-action using blue-cyan gradient theme.",
+  "frontend/src/pages/AppDevelopmentPage.tsx": "App development service page showcasing native and cross-platform mobile solutions, platform support, key features, and services using purple-pink gradient theme.",
+  "frontend/src/pages/SEOMarketingPage.tsx": "SEO and digital marketing service page highlighting optimization strategies, marketing services, proven results with statistics, and growth-focused messaging using green-emerald gradient theme.",
+  "frontend/src/pages/AIMLPage.tsx": "AI/ML solutions page featuring machine learning capabilities, intelligent automation, use cases with real-world impact metrics, and comprehensive AI services using violet-purple gradient theme.",
+  "frontend/src/pages/CloudServicesPage.tsx": "Cloud services page for AWS and GCP solutions, infrastructure setup, migration services, platform technologies, and benefits of cloud adoption using sky-blue gradient theme.",
+  "frontend/src/pages/BackendSupportPage.tsx": "Backend development service page covering API development, database design, server-side logic, security features, and backend technologies using orange-red gradient theme.",
+  "frontend/src/pages/BusinessManagementPage.tsx": "Business management and digital transformation page highlighting process optimization, analytics, workflow automation, and operational excellence using indigo-blue gradient theme.",
+  "frontend/src/pages/OtherExpertisePage.tsx": "Combined expertise page showcasing additional services including UX/UI design, DevOps, IT consulting, system integration, cybersecurity, and startup support with detailed feature lists for each.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens matching the tech-focused design system, custom animations, and responsive container settings."
+}
